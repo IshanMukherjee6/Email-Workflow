@@ -1,16 +1,34 @@
+# Operating systems
 .DS_Store
 Thumbs.db
 desktop.ini
 ~*
+
+# UiPath local/cache artifacts
 *_UiCache.zip
 **/.local
 *.crswap
 **/.entities/EntitiesBundle.*.zip
 remote-repository.config.json
 .sw-path-marker
+.git-studioweb/
+
+# Python / JavaScript tooling
 venv/
 .venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
 node_modules/
-**/.agent-builder/
-.git-studioweb/
+
+# Local environment and secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/**
+*.pem
+*.key
+*.p12
+*.pfx
