@@ -1,0 +1,24 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "42503717-6ca5-4a76-4f2e-08df5d05f749",
+  "SolutionName": "Automatrix",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Discrepancy Investigation Agent/project.uiproj",
+      "Id": "22aae62a-4d11-4cac-89b3-898f59cfb72b"
+    },
+    {
+      "Type": "Flow",
+      "ProjectRelativePath": "Flow/project.uiproj",
+      "Id": "63be2e77-6901-4a80-a9ba-58bbe069a20d"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Data Extraction Agent/project.uiproj",
+      "Id": "de2529ab-281c-4ff9-89fe-c89d3d4ea649"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

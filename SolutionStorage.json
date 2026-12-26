@@ -1,0 +1,17 @@
+{
+  "SolutionId": "42503717-6ca5-4a76-4f2e-08df5d05f749",
+  "Projects": [
+    {
+      "ProjectId": "e0473bf4-e95f-4603-bb4b-1388c580e76c",
+      "ProjectRelativePath": "Discrepancy Investigation Agent/project.uiproj"
+    },
+    {
+      "ProjectId": "68fd6480-f041-4b2e-9997-a7e8ce1dee9f",
+      "ProjectRelativePath": "Flow/project.uiproj"
+    },
+    {
+      "ProjectId": "0549100b-2057-4c57-bfc7-e4daf2084b82",
+      "ProjectRelativePath": "Data Extraction Agent/project.uiproj"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "c4426a31-4679-4ff4-bd26-ade33b84ceae",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "5617a146-279b-4548-871d-5098dfe6beed"
+  ],
+  "evaluations": [
+    {
+      "id": "debea12f-4365-47cc-8de6-6152ec8d1d3b",
+      "name": "Debug Run 22/12/2026, 22:49:03",
+      "inputs": {
+        "InvoiceText": "NORTHSTAR OFFICE SOLUTIONS LTD.\n1450 Harbour Centre Drive, Suite 620\nVancouver, BC V6B 5K3, Canada\nPhone: +1 604 555 0184 | Email: billing@northstaroffice.ca\n\nINVOICE\nInvoice No.: NS-INV-2026-1187\nInvoice Date: December 18, 2026\nPayment Terms: Net 30\nDue Date: January 17, 2027\nCustomer PO: PO-84729-MKT\n\nBill To:\nCedar & Finch Marketing Inc.\n88 King Street West, Floor 9\nToronto, ON M5H 1J9, Canada\n\nDescription                         Item Code       Qty       Unit Price       Amount\nErgonomic Task Chair, Graphite       ETO-CH-440       6          CAD 389.50     CAD 2,337.00\nHeight-Adjustable Desk, 60 in.       ETO-DS-602       4          CAD 745.00     CAD 2,980.00\nCable Management Tray                ETO-CM-018       10         CAD 42.75      CAD 427.50\n\nSubtotal:                                                           CAD 5,744.50\nGST (5%):                                                          CAD 287.23\nPST (7%):                                                          CAD 402.12\nTotal Due:                                                         CAD 6,433.85\n\nRemit payment to:\nNorthstar Office Solutions Ltd.\nPO Box 77214, Pacific Centre RPO\nVancouver, BC V7Y 1K2, Canada\n\nQuestions regarding this invoice? Contact billing@northstaroffice.ca."
+      },
+      "expectedOutput": {
+        "invoiceData": "{\"invoice_number\":\"NS-INV-2026-1187\",\"issue_date\":\"2026-12-18\",\"due_date\":\"2027-01-17\",\"po_reference\":\"PO-84729-MKT\",\"currency\":\"CAD\",\"vendor_name\":\"NORTHSTAR OFFICE SOLUTIONS LTD.\",\"vendor_address\":\"1450 Harbour Centre Drive, Suite 620\\nVancouver, BC V6B 5K3, Canada\",\"remit_to_address\":\"Northstar Office Solutions Ltd.\\nPO Box 77214, Pacific Centre RPO\\nVancouver, BC V7Y 1K2, Canada\",\"contact_email\":\"billing@northstaroffice.ca\",\"line_items\":[{\"description\":\"Ergonomic Task Chair, Graphite\",\"sku_or_code\":\"ETO-CH-440\",\"quantity\":6,\"unit_rate\":389.5,\"amount\":2337},{\"description\":\"Height-Adjustable Desk, 60 in.\",\"sku_or_code\":\"ETO-DS-602\",\"quantity\":4,\"unit_rate\":745,\"amount\":2980},{\"description\":\"Cable Management Tray\",\"sku_or_code\":\"ETO-CM-018\",\"quantity\":10,\"unit_rate\":42.75,\"amount\":427.5}],\"subtotal\":5744.5,\"tax\":689.35,\"total\":6433.85,\"extraction_notes\":null}"
+      },
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "c4426a31-4679-4ff4-bd26-ade33b84ceae",
+      "createdAt": "2026-12-22T17:19:03.324Z",
+      "updatedAt": "2026-12-22T17:19:03.324Z",
+      "source": "firstSuccessfulRun"
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-12-20T16:38:53.405Z",
+  "updatedAt": "2026-12-22T17:19:03.324Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/new.bpmn#emailReceived1",
+      "uniqueId": "8655397d-9f18-4d4a-8834-acd73fc56865",
+      "type": "flow",
+      "input": {
+        "type": "object",
+        "properties": {}
+      },
+      "output": {
+        "type": "object",
+        "properties": {}
+      },
+      "displayName": "Email Received"
+    },
+    {
+      "filePath": "content/ba6565c6-20ca-4c1a-a499-7cb50ce5ade8/agent.json",
+      "uniqueId": "ba6565c6-20ca-4c1a-a499-7cb50ce5ade8",
+      "type": "agent",
+      "targetRuntime": "pythonAgent",
+      "input": {
+        "type": "object",
+        "properties": {
+          "discrepancyInvestigationAgent1__output": {
+            "description": "Bound from $vars.discrepancyInvestigationAgent1.output",
+            "x-uipath-type": "object"
+          }
+        }
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string"
+          }
+        }
+      },
+      "displayName": "Mail generating Agent",
+      "hiddenAtDesignTime": true
+    }
+  ]
+}

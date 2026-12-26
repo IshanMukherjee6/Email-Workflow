@@ -1,0 +1,115 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "connection",
+      "key": "c85f811f-8411-4e5d-89f7-d5ed0dab9aa3",
+      "id": "connectionc85f811f-8411-4e5d-89f7-d5ed0dab9aa3",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "c85f811f-8411-4e5d-89f7-d5ed0dab9aa3",
+          "isExpression": false,
+          "displayName": "uipath-google-gmail connection"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Email Received",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "uipath-google-gmail connection",
+        "UseConnectionService": "true",
+        "Connector": "uipath-google-gmail"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "2c2c94a0-b37b-489d-b81e-219c05d5722b",
+      "id": "process2c2c94a0-b37b-489d-b81e-219c05d5722b",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "Data Extraction Agent",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Data Extraction Agent",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "91f39737-cdb8-4d36-9730-2d235e175bf9",
+      "id": "process91f39737-cdb8-4d36-9730-2d235e175bf9",
+      "value": {
+        "folderPath": {
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "Discrepancy Investigation Agent",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Discrepancy Investigation Agent",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "EventTrigger",
+      "key": "c85f811f-8411-4e5d-89f7-d5ed0dab9aa3_8655397d-9f18-4d4a-8834-acd73fc56865",
+      "id": "EventTriggerc85f811f-8411-4e5d-89f7-d5ed0dab9aa3_8655397d-9f18-4d4a-8834-acd73fc56865",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "c85f811f-8411-4e5d-89f7-d5ed0dab9aa3",
+          "isExpression": false
+        },
+        "EntryPointUniqueId": {
+          "defaultValue": "8655397d-9f18-4d4a-8834-acd73fc56865",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "Connector": "uipath-google-gmail",
+        "ActivityName": "Email Received",
+        "BindingsVersion": "2.2",
+        "ObjectName": "Message",
+        "Operation": "EMAIL_RECEIVED",
+        "FilterExpression": "(ParentFolders[?ID=='INBOX']) && ((contains(Subject,'invoice')))"
+      }
+    },
+    {
+      "resource": "Property",
+      "key": "emailReceived1_8655397d-9f18-4d4a-8834-acd73fc56865",
+      "value": {
+        "ParentFolders[*].ID": {
+          "defaultValue": "INBOX",
+          "isExpression": false
+        }
+      },
+      "activityDisplayName": "connector-activity",
+      "metadata": {
+        "ActivityName": "Email Received",
+        "BindingsVersion": "2.2",
+        "ObjectName": "Message",
+        "Operation": "EMAIL_RECEIVED",
+        "ParentResourceKey": "EventTrigger.c85f811f-8411-4e5d-89f7-d5ed0dab9aa3_8655397d-9f18-4d4a-8834-acd73fc56865",
+        "TriggerCreateParameters": "ParentFolders[*].ID",
+        "DebugQueryParameters": "ParentFolders[*].ID"
+      },
+      "id": "Property_8655397d-9f18-4d4a-8834-acd73fc56865"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "tenants": [
+    {
+      "tenantKey": "2bc801f2-8b57-4ace-82e6-2a53a1f9cb04",
+      "resources": [
+        {
+          "solutionResourceKey": "c85f811f-8411-4e5d-89f7-d5ed0dab9aa3",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "c85f811f-8411-4e5d-89f7-d5ed0dab9aa3",
+            "resourceName": "ishanmukherjee65@gmail.com",
+            "folderKey": "e6875f1a-1373-4def-90ea-6f97b34749cf",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "e6875f1a-1373-4def-90ea-6f97b34749cf",
+            "type": "Reference",
+            "kind": "connection"
+          }
+        }
+      ]
+    }
+  ]
+}
