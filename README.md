@@ -104,6 +104,8 @@ The prompt defines a **USD 100 total-difference threshold** for escalation. This
 
 The exported solution declares a minimum Studio version of **2025.04.0**.
 
+**Model-version note:** The live UiPath workflow is reported by the project owner to use GPT-6.1 Terra for its autonomous agent. The committed agent JSON snapshots currently contain `gpt-5.6-terra` in their model settings. Treat the live UiPath configuration as authoritative and re-export the solution after confirming the intended model settings, so the repository and deployed workflow do not drift.
+
 ---
 
 ## Repository structure
