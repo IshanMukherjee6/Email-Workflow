@@ -974,8 +974,8 @@
           },
           "assignee": {
             "type": "user",
-            "value": "ishanmukherjee65@gmail.com",
-            "displayName": "ishanmukherjee65@gmail.com"
+            "value": "YOUR_APPROVER_EMAIL@example.com",
+            "displayName": "YOUR_APPROVER_EMAIL@example.com"
           }
         }
       },
